@@ -1,0 +1,10 @@
+id,name,latitude,longitude,cooling,size,servers,city,country
+90001,Roubaix,50.6942,3.1746,direct_liquid,hyperscale,30000,Roubaix,France
+90002,Gravelines,50.987,2.1281,direct_liquid,hyperscale,45000,Gravelines,France
+90003,Strasbourg,48.5734,7.7521,direct_liquid,medium,25095,Strasbourg,France
+90004,Erith,51.4805,0.1745,direct_liquid,hyperscale,40000,Erith,United Kingdom
+90005,Limburg,50.3833,8.0667,direct_liquid,hyperscale,45000,Limburg,Germany
+90006,Ozarow,52.1936,20.7963,direct_liquid,large,41161,Ozarow Mazowiecki,Poland
+90007,Vint Hill,38.7217,-77.6875,direct_liquid,large,43870,Vint Hill,USA
+90008,Hillsboro (OVH),45.5229,-122.9898,direct_liquid,hyperscale,80000,Hillsboro,USA
+90009,Beauharnois,45.3167,-73.8833,direct_liquid,hyperscale,90000,Beauharnois,Canada
